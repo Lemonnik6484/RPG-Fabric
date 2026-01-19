@@ -1,0 +1,35 @@
+{
+	"schemaVersion": 1,
+	"id": "rpg",
+	"version": "${version}",
+	"name": "RPG",
+	"description": "A mod that adds very cool things, that you should play with RIGHT NOW",
+	"authors": [
+		"Kamilski",
+		"Lemonnik"
+	],
+	"contact": {
+		"homepage": "https://modrinth.com/mod/kamilskis-additions",
+		"sources": "https://github.com/Lemonnik6484/RPG-Fabric"
+	},
+	"license": "Apache-2.0",
+	"icon": "assets/rpg/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"dev.lemonnik.rpg.RpgMod"
+		],
+		"fabric-datagen": [
+			"dev.lemonnik.rpg.RpgModDataGenerator"
+		]
+	},
+	"mixins": [
+		"rpg.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.18.4",
+		"minecraft": "~1.20.1",
+		"java": ">=17",
+		"fabric-api": "*"
+	}
+}
